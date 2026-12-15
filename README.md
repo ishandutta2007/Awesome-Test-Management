@@ -75,6 +75,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - 📝 BDD/Gherkin living documentation tools that complement case management.
 - 🏠 Homegrown solutions built on wikis, databases, or simple web apps for small teams.
 - 🔄 Many CI-oriented result collectors and dashboards that feed into broader QA processes.
+- [Redo](https://github.com/uniqueopensource/redo) — Open-source GitHub Action that suggests which manual QA checklist items to repeat after a pull request changes. It complements a test-management system rather than executing or storing tests.
 
 **Frameworks for building custom systems**: Start with **Kiwi TCMS** for a modern, actively maintained, full-featured open-source TMS with strong automation support. Use **TestLink** when you prefer a classic, highly customizable PHP-based system. Combine either with bug trackers and CI reporters for end-to-end visibility. For highly specialized needs, extend these platforms via their APIs or build lightweight repositories on top of existing project management tools. 🛠️
 
